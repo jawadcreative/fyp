@@ -8,8 +8,8 @@ const required = [
   "VITE_APPWRITE_DATABASE_ID",
   "VITE_APPWRITE_USERS_TABLE_ID",
   "VITE_APPWRITE_TRIPS_TABLE_ID",
-  "VITE_GEMINI_API_KEY",
-  "VITE_UNSPLASH_ACCESS_KEY",
+  "GEMINI_API_KEY",
+  "UNSPLASH_ACCESS_KEY",
 ];
 
 required.forEach((key) => {
@@ -23,10 +23,10 @@ export const config = {
   endPoint: import.meta.env.VITE_APPWRITE_ENDPOINT,
   projectID: import.meta.env.VITE_APPWRITE_PROJECT_ID,
   databaseID: import.meta.env.VITE_APPWRITE_DATABASE_ID,
-  geminiApiKey: import.meta.env.VITE_GEMINI_API_KEY,
+  geminiApiKey: import.meta.env.GEMINI_API_KEY,
   userstableID: import.meta.env.VITE_APPWRITE_USERS_TABLE_ID,
   tripsTableID: import.meta.env.VITE_APPWRITE_TRIPS_TABLE_ID,
-  unsplashAccessKey: import.meta.env.VITE_UNSPLASH_ACCESS_KEY,
+  unsplashAccessKey: import.meta.env.UNSPLASH_ACCESS_KEY,
 };
 
 const client = new Client()
