@@ -52,7 +52,6 @@ export const registerUser = async ({ name, email, password }) => {
         userId: newAccount.$id,
         name: cleanName,
         email: cleanEmail,
-        password,
         avatar: imageUrl
       },
     );

@@ -27,7 +27,7 @@ const Register = () => {
     };
 
     const handleSubmit = async (e) => {
-        setLoading(true)
+        setLoad(true)
         e.preventDefault();
         setError("");
         setSuccess("");
@@ -41,7 +41,7 @@ const Register = () => {
         } catch (error) {
             setError(error.message || "Registration failed.");
         }finally{
-            setLoading(false)
+            setLoad(false)
         }
     };
 
